@@ -1,0 +1,6 @@
+{
+  "name": "HimalDrive",
+  "description": "Cross-platform multiplayer driving simulator with realistic physics, steering wheel controls, city roads, Nepali village off-road trails, and customizable Bolero Double Camper, Scorpio, and Omni Van.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

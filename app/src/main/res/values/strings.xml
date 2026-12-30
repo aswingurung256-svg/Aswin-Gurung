@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">HimalDrive</string>
+    <string name="hero_banner_desc">Golden hour Himalayan mountain road overlooking snow-capped Annapurna peaks</string>
+    <string name="map_city_desc">Kathmandu city boulevard at twilight</string>
+    <string name="map_village_desc">Rugged Nepali village dirt switchback trail</string>
+    <string name="multiplayer_convoy_desc">Convoy of 4x4 pickups and SUVs crossing a Himalayan mountain pass</string>
+    <string name="nav_home">Drive</string>
+    <string name="nav_garage">Garage</string>
+    <string name="nav_multiplayer">Online</string>
+    <string name="nav_settings">Settings</string>
+</resources>
